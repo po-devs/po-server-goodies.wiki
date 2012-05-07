@@ -1,1 +1,8 @@
-Welcome to the po-server-goodies wiki!
+Some useful links:
+
+Pokemon Online Scripting API:
+http://wiki.pokemon-online.eu/view/Scripting
+
+Guide for Mafia themes:
+http://wiki.pokemon-online.eu/view/Community:Mafia/Scripting
+
