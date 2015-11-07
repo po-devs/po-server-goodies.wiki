@@ -1,7 +1,7 @@
 Some useful links:
 
 Pokemon Online Scripting API:
-http://wiki.pokemon-online.eu/view/Scripting
+https://github.com/po-devs/pokemon-online/wiki/Scripts-Home
 
 Guide for Mafia themes:
 http://wiki.pokemon-online.eu/view/Community:Mafia/Scripting
